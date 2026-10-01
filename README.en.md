@@ -66,6 +66,22 @@ Work done notably on:
 
 ➡️ [View project](https://github.com/entrezunfredici/Weiagen)
 
+### mircapgen
+
+Python framework for secure **[MCP](https://modelcontextprotocol.io) microservices** for AI agents. The developer writes a business feature; the framework turns it into a securely usable MCP tool (authentication, permissions, filtering), so this infrastructure doesn't have to be rewritten for every service.
+
+**Stack:** Python 3.11+, MCP SDK, Starlette / Uvicorn, Pydantic, pytest, ruff, pyright.
+
+Work done notably on:
+- declaring business features with a decorator, automatically exposed as MCP tools;
+- access keys, roles/permissions (RBAC) and per-agent filtering of visible features;
+- HTTP transport and an in-process mode for testing;
+- example service (CRM) and test suite.
+
+> 🚧 Prototype (v0.0) — specification written, first building blocks in place. Complements Weiagen's deny-by-default rights approach on the microservice side.
+
+➡️ [View project](https://github.com/entrezunfredici/mircapgen)
+
 <!--### Python tools
 
 Development of Python tools to automate development tasks and manage local environments.
