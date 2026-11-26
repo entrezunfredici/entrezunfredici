@@ -4,7 +4,7 @@
 
 Junior software/web developer specialized mainly in **Python** and **JavaScript**, with **3 years of work-study experience** building web applications, internal tools, and backend services.
 
-I'm particularly interested in backend development, API/microservices architectures, automation, and tools that solve concrete business problems. I've also worked on applications close to AI.
+I'm particularly interested in backend development, DevOps and testing, API/microservices architectures, automation, and tools that solve concrete business problems. I've also worked on applications close to AI.
 
 ## 🛠️ Main technologies
 
@@ -27,29 +27,48 @@ I'm particularly interested in backend development, API/microservices architectu
 - GitHub Actions
 - Swagger / OpenAPI
 - Kubernetes — application deployment (manifests, prod/staging environments)
+- Automated testing (pytest, Jest, Vitest, Playwright)
 
 **Other**
 - JWT / authentication
 - bcrypt
 - COBOL / Mainframe — currently learning
+- C++ — currently learning
 
 ## 🚀 Projects
 
 ### MyMemoMaster
 
-Web learning platform featuring mind maps, flashcards, and various revision mechanisms.
+Web learning platform featuring mind maps, flashcards, and various revision mechanisms. Collaborative project of which I'm the main contributor.
 
-**Stack:** Vue.js, Node.js, Express, PostgreSQL, Sequelize, Docker.
+**Stack:** Vue.js, Pinia, Node.js, Express, PostgreSQL, Sequelize, Redis / BullMQ, Capacitor (Android), Docker, GitHub Actions.
 
 Work done notably on:
 - frontend/backend architecture;
 - REST API;
-- JWT authentication;
+- JWT and OAuth authentication;
 - user and data management;
 - containerized deployment;
-- CI/CD.
+- AI-assisted generation of flashcards and exercises;
+- gamification (badges, daily goals) and content sharing;
+- CI/CD and automated security checks (CodeQL, gitleaks, OWASP ZAP).
 
 ➡️ [View project](https://github.com/entrezunfredici/MyMemoMaster) · 🌐 [Live demo](https://my-memo-master.com)
+
+### Votéapol
+
+Open source explorer for roll-call votes of the French National Assembly: find a vote, see how each political group voted, and trace it back to the official source.
+
+**Stack:** Python (ETL), SQLite, Vue 3, TypeScript, Tailwind CSS, Cloudflare, GitHub Actions.
+
+Work done notably on:
+- ETL over official open data, with provenance tracking (source URL, SHA-256 hash);
+- algorithms documented one by one, then covered by tests;
+- fully static architecture (pre-computed JSON files, no API or database in production).
+
+> 🚧 In development — ETL written and tested, web interface in progress.
+
+➡️ [View project](https://github.com/entrezunfredici/Vot-apol)
 
 ### Weiagen
 
@@ -70,7 +89,7 @@ Work done notably on:
 
 Python framework for secure **[MCP](https://modelcontextprotocol.io) microservices** for AI agents. The developer writes a business feature; the framework turns it into a securely usable MCP tool (authentication, permissions, filtering), so this infrastructure doesn't have to be rewritten for every service.
 
-**Stack:** Python 3.11+, MCP SDK, Starlette / Uvicorn, Pydantic, pytest, ruff, pyright.
+**Stack:** Python 3.11+, MCP SDK, Starlette / Uvicorn, Pydantic, pytest, ruff, pyright, GitHub Actions.
 
 Work done notably on:
 - declaring business features with a decorator, automatically exposed as MCP tools;
@@ -81,6 +100,16 @@ Work done notably on:
 > 🚧 Prototype (v0.0) — specification written, first building blocks in place. Complements Weiagen's deny-by-default rights approach on the microservice side.
 
 ➡️ [View project](https://github.com/entrezunfredici/mircapgen)
+
+### RIVET
+
+*Radar Integration, Verification & Evaluation Toolkit*: a Python project to practice test-driven development (TDD) and verification, based on a simple radar detection model.
+
+**Stack:** Python, pytest, GitHub Actions (tests across several Python versions).
+
+> 🚧 Very early stage.
+
+➡️ [View project](https://github.com/entrezunfredici/RIVET)
 
 <!--### Python tools
 
@@ -97,6 +126,8 @@ Examples:
 ### Other projects & learning
 
 - 🎛️ [k8s_neon_beat](https://github.com/entrezunfredici/k8s_neon_beat) — Kubernetes manifests to deploy *Neon Beat* (Rust backend, 3 React/Vite frontends, CouchDB) to production and staging.
+- ✈️ [Simairtra](https://github.com/entrezunfredici/Simairtra) — simplified air traffic simulator in C++ (design in progress).
+- 🤖 [ai_sandbox](https://github.com/entrezunfredici/ai_sandbox) — sandbox to explore AI step by step, starting with linear regression.
 - 🖥️ [cobol_sandbox](https://github.com/entrezunfredici/cobol_sandbox) — COBOL / Mainframe learning sandbox.
 - 🌐 [my_memo_master_landing_page](https://github.com/entrezunfredici/my_memo_master_landing_page) — MyMemoMaster's landing page, deployed on Cloudflare Pages (automatic build/deploy on every push).
 
@@ -108,13 +139,15 @@ I'm mainly continuing to deepen:
 - JavaScript / Node.js;
 - Docker and Kubernetes;
 - distributed architectures;
+- testing and test-driven development (TDD);
+- C++ and machine learning basics;
 - COBOL, JCL, DB2, and the Mainframe environment.
 
 I'm also building several personal projects to experiment with new architectures and technologies.
 
 ## 🎯 What I'm looking for
 
-I'm mainly looking for **junior Python/backend developer** opportunities, while staying open to roles focused on **JavaScript/Node.js, full-stack, Odoo, or AI**.
+I'm mainly looking for junior opportunities in **Python/backend development** as well as **DevOps and testing** (CI/CD, containerization, deployment, test automation), while staying open to roles focused on **JavaScript/Node.js, full-stack, Odoo, or AI**.
 
 📍 Toulouse, France (Occitanie)
 

@@ -4,7 +4,7 @@
 
 Développeur logiciel/web junior spécialisé principalement en **Python** et **JavaScript**, avec **3 ans d'expérience en alternance** dans le développement d'applications web, d'outils internes et de services backend.
 
-Je m'intéresse particulièrement au développement backend, aux architectures API/microservices, à l'automatisation et aux outils permettant de résoudre des problématiques métier concrètes. Je me suis également intéressé aux applications proches de l'IA.
+Je m'intéresse particulièrement au développement backend, au DevOps et aux tests, aux architectures API/microservices, à l'automatisation et aux outils permettant de résoudre des problématiques métier concrètes. Je me suis également intéressé aux applications proches de l'IA.
 
 ## 🛠️ Technologies principales
 
@@ -27,29 +27,48 @@ Je m'intéresse particulièrement au développement backend, aux architectures A
 - GitHub Actions
 - Swagger / OpenAPI
 - Kubernetes — déploiement d'applications (manifests, environnements prod/préprod)
+- Tests automatisés (pytest, Jest, Vitest, Playwright)
 
 **Autres**
 - JWT / authentification
 - bcrypt
 - COBOL / Mainframe — en cours d'apprentissage
+- C++ — en cours d'apprentissage
 
 ## 🚀 Projets
 
 ### MyMemoMaster
 
-Plateforme web d'apprentissage permettant notamment d'utiliser des cartes mentales, des flashcards et différents mécanismes de révision.
+Plateforme web d'apprentissage permettant notamment d'utiliser des cartes mentales, des flashcards et différents mécanismes de révision. Projet collaboratif dont je suis le principal contributeur.
 
-**Stack :** Vue.js, Node.js, Express, PostgreSQL, Sequelize, Docker.
+**Stack :** Vue.js, Pinia, Node.js, Express, PostgreSQL, Sequelize, Redis / BullMQ, Capacitor (Android), Docker, GitHub Actions.
 
 Travail réalisé notamment sur :
 - architecture frontend/backend ;
 - API REST ;
-- authentification JWT ;
+- authentification JWT et OAuth ;
 - gestion des utilisateurs et des données ;
 - déploiement conteneurisé ;
-- CI/CD.
+- génération de cartes et d'exercices assistée par IA ;
+- gamification (badges, objectifs quotidiens) et partage de contenus ;
+- CI/CD et contrôles de sécurité automatisés (CodeQL, gitleaks, OWASP ZAP).
 
 ➡️ [Voir le projet](https://github.com/entrezunfredici/MyMemoMaster) · 🌐 [Démo en ligne](https://my-memo-master.com)
+
+### Votéapol
+
+Explorateur open source des scrutins de l'Assemblée nationale : retrouver un vote, voir comment chaque groupe politique a voté et remonter à la source officielle.
+
+**Stack :** Python (ETL), SQLite, Vue 3, TypeScript, Tailwind CSS, Cloudflare, GitHub Actions.
+
+Travail réalisé notamment sur :
+- ETL sur les données open data officielles, avec traçabilité de la provenance (URL source, empreinte SHA-256) ;
+- algorithmes documentés un par un puis couverts par des tests ;
+- architecture entièrement statique (fichiers JSON pré-calculés, ni API ni base de données en production).
+
+> 🚧 En développement — ETL écrit et testé, interface web en cours.
+
+➡️ [Voir le projet](https://github.com/entrezunfredici/Vot-apol)
 
 ### Weiagen
 
@@ -70,7 +89,7 @@ Travail réalisé notamment sur :
 
 Framework Python de **microservices [MCP](https://modelcontextprotocol.io)** sécurisés pour agents IA. Le développeur écrit une fonctionnalité métier ; le framework la transforme en outil MCP exploitable de façon sécurisée (authentification, droits, filtrage), sans qu'il ait à réécrire cette infrastructure à chaque service.
 
-**Stack :** Python 3.11+, MCP SDK, Starlette / Uvicorn, Pydantic, pytest, ruff, pyright.
+**Stack :** Python 3.11+, MCP SDK, Starlette / Uvicorn, Pydantic, pytest, ruff, pyright, GitHub Actions.
 
 Travail réalisé notamment sur :
 - déclaration de fonctionnalités métier par décorateur, exposées automatiquement comme outils MCP ;
@@ -81,6 +100,16 @@ Travail réalisé notamment sur :
 > 🚧 Prototype (v0.0) — cahier des charges rédigé, premières briques en place. Complète l'approche « droits deny-by-default » de Weiagen côté microservices.
 
 ➡️ [Voir le projet](https://github.com/entrezunfredici/mircapgen)
+
+### RIVET
+
+*Radar Integration, Verification & Evaluation Toolkit* : projet Python pour pratiquer le développement piloté par les tests (TDD) et la vérification, à partir d'un modèle simple de détection radar.
+
+**Stack :** Python, pytest, GitHub Actions (tests sur plusieurs versions de Python).
+
+> 🚧 Tout début du projet.
+
+➡️ [Voir le projet](https://github.com/entrezunfredici/RIVET)
 
 <!--### Outils Python
 
@@ -97,6 +126,8 @@ Exemples :
 ### Autres projets & apprentissage
 
 - 🎛️ [k8s_neon_beat](https://github.com/entrezunfredici/k8s_neon_beat) — manifestes Kubernetes pour déployer *Neon Beat* (backend Rust, 3 frontends React/Vite, CouchDB) en prod et préprod.
+- ✈️ [Simairtra](https://github.com/entrezunfredici/Simairtra) — simulateur de trafic aérien simplifié en C++ (en cours de conception).
+- 🤖 [ai_sandbox](https://github.com/entrezunfredici/ai_sandbox) — bac à sable pour explorer l'IA pas à pas, en commençant par la régression linéaire.
 - 🖥️ [cobol_sandbox](https://github.com/entrezunfredici/cobol_sandbox) — bac à sable d'apprentissage COBOL / environnement Mainframe.
 - 🌐 [my_memo_master_landing_page](https://github.com/entrezunfredici/my_memo_master_landing_page) — landing page de MyMemoMaster, déployée sur Cloudflare Pages (build/déploiement automatique à chaque push).
 
@@ -108,13 +139,15 @@ Je continue principalement à approfondir :
 - JavaScript / Node.js ;
 - Docker et Kubernetes ;
 - les architectures distribuées ;
+- les tests et le développement piloté par les tests (TDD) ;
+- C++ et les bases du machine learning ;
 - COBOL, JCL, DB2 et l'environnement Mainframe.
 
 Je développe également plusieurs projets personnels afin d'expérimenter de nouvelles architectures et technologies.
 
 ## 🎯 Ce que je recherche
 
-Je recherche principalement des opportunités de **développeur Python/backend junior**, tout en restant ouvert aux postes orientés **JavaScript/Node.js, full-stack, Odoo ou IA**.
+Je recherche principalement des opportunités junior en **développement Python/backend** comme en **DevOps et tests** (CI/CD, conteneurisation, déploiement, automatisation des tests), tout en restant ouvert aux postes orientés **JavaScript/Node.js, full-stack, Odoo ou IA**.
 
 📍 Toulouse / Occitanie
 
