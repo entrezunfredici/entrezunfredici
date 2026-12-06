@@ -34,6 +34,7 @@ Je m'intéresse particulièrement au développement backend, au DevOps et aux te
 - bcrypt
 - COBOL / Mainframe — en cours d'apprentissage
 - C++ — en cours d'apprentissage
+- Rust — en cours d'apprentissage
 
 ## 🚀 Projets
 
@@ -50,8 +51,9 @@ Travail réalisé notamment sur :
 - gestion des utilisateurs et des données ;
 - déploiement conteneurisé ;
 - génération de cartes et d'exercices assistée par IA ;
+- révision guidée et politique de révision adaptative ;
 - gamification (badges, objectifs quotidiens) et partage de contenus ;
-- CI/CD et contrôles de sécurité automatisés (CodeQL, gitleaks, OWASP ZAP).
+- tests end-to-end (Playwright) et CI/CD avec contrôles de sécurité automatisés (CodeQL, gitleaks, OWASP ZAP).
 
 ➡️ [Voir le projet](https://github.com/entrezunfredici/MyMemoMaster) · 🌐 [Démo en ligne](https://my-memo-master.com)
 
@@ -63,12 +65,13 @@ Explorateur open source des scrutins de l'Assemblée nationale : retrouver un vo
 
 Travail réalisé notamment sur :
 - ETL sur les données open data officielles, avec traçabilité de la provenance (URL source, empreinte SHA-256) ;
-- algorithmes documentés un par un puis couverts par des tests ;
+- 16 algorithmes documentés un par un puis couverts par des tests ;
+- pipeline quotidien automatisé (GitHub Actions) avec publication soumise à validation humaine ;
 - architecture entièrement statique (fichiers JSON pré-calculés, ni API ni base de données en production).
 
-> 🚧 En développement — ETL écrit et testé, interface web en cours.
+> 🚀 Première version en ligne — reste notamment les tests de composants et la vérification multi-navigateurs.
 
-➡️ [Voir le projet](https://github.com/entrezunfredici/Vot-apol)
+➡️ [Voir le projet](https://github.com/entrezunfredici/Vot-apol) · 🌐 [Site en ligne](https://voteapol.vocklor.com/)
 
 ### Weiagen
 
@@ -97,7 +100,7 @@ Travail réalisé notamment sur :
 - exposition HTTP et mode in-process pour les tests ;
 - exemple de service (CRM) et suite de tests.
 
-> 🚧 Prototype (v0.0) — cahier des charges rédigé, premières briques en place. Complète l'approche « droits deny-by-default » de Weiagen côté microservices.
+> 🚧 Prototype (v0.0) — cahier des charges rédigé, premières briques et CI en place. Complète l'approche « droits deny-by-default » de Weiagen côté microservices.
 
 ➡️ [Voir le projet](https://github.com/entrezunfredici/mircapgen)
 
@@ -107,7 +110,12 @@ Travail réalisé notamment sur :
 
 **Stack :** Python, pytest, GitHub Actions (tests sur plusieurs versions de Python).
 
-> 🚧 Tout début du projet.
+Travail réalisé notamment sur :
+- capteurs simulés et capteurs à séquence prédéfinie ;
+- moniteur et suivi de cibles ;
+- tests unitaires et d'intégration écrits en TDD.
+
+> 🚧 En développement actif.
 
 ➡️ [Voir le projet](https://github.com/entrezunfredici/RIVET)
 
@@ -125,6 +133,10 @@ Exemples :
 
 ### Autres projets & apprentissage
 
+- 🚀 [SPAGE](https://github.com/entrezunfredici/SPAGE) — moteur de simulation multiphysique et de jeu 3D en Rust, avec moteur physique et de rendu sur mesure ; première version *headless* (en cours de conception).
+- 🔌 [OMOCP](https://github.com/entrezunfredici/OMOCP) — plugin OpenClaw pour connecter un agent IA à Odoo via des actions métier bornées, validées et auditables (en cours).
+- 📥 [otp](https://github.com/entrezunfredici/otp) — *odoo_task_porter* : CLI Python d'import/export de tâches Odoo 19 (XML-RPC) depuis/vers des fichiers Markdown.
+- 🧱 [pta](https://github.com/entrezunfredici/pta) — template de projet [Copier](https://copier.readthedocs.io) (Django ou Express + Vue, Docker, Traefik, CI et déploiement Swarm).
 - 🎛️ [k8s_neon_beat](https://github.com/entrezunfredici/k8s_neon_beat) — manifestes Kubernetes pour déployer *Neon Beat* (backend Rust, 3 frontends React/Vite, CouchDB) en prod et préprod.
 - ✈️ [Simairtra](https://github.com/entrezunfredici/Simairtra) — simulateur de trafic aérien simplifié en C++ (en cours de conception).
 - 🤖 [ai_sandbox](https://github.com/entrezunfredici/ai_sandbox) — bac à sable pour explorer l'IA pas à pas, en commençant par la régression linéaire.
@@ -140,7 +152,7 @@ Je continue principalement à approfondir :
 - Docker et Kubernetes ;
 - les architectures distribuées ;
 - les tests et le développement piloté par les tests (TDD) ;
-- C++ et les bases du machine learning ;
+- Rust, C++ et les bases du machine learning ;
 - COBOL, JCL, DB2 et l'environnement Mainframe.
 
 Je développe également plusieurs projets personnels afin d'expérimenter de nouvelles architectures et technologies.

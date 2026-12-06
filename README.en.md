@@ -34,6 +34,7 @@ I'm particularly interested in backend development, DevOps and testing, API/micr
 - bcrypt
 - COBOL / Mainframe — currently learning
 - C++ — currently learning
+- Rust — currently learning
 
 ## 🚀 Projects
 
@@ -50,8 +51,9 @@ Work done notably on:
 - user and data management;
 - containerized deployment;
 - AI-assisted generation of flashcards and exercises;
+- guided revision and adaptive revision policy;
 - gamification (badges, daily goals) and content sharing;
-- CI/CD and automated security checks (CodeQL, gitleaks, OWASP ZAP).
+- end-to-end tests (Playwright) and CI/CD with automated security checks (CodeQL, gitleaks, OWASP ZAP).
 
 ➡️ [View project](https://github.com/entrezunfredici/MyMemoMaster) · 🌐 [Live demo](https://my-memo-master.com)
 
@@ -63,12 +65,13 @@ Open source explorer for roll-call votes of the French National Assembly: find a
 
 Work done notably on:
 - ETL over official open data, with provenance tracking (source URL, SHA-256 hash);
-- algorithms documented one by one, then covered by tests;
+- 16 algorithms documented one by one, then covered by tests;
+- automated daily pipeline (GitHub Actions) with publication gated by human approval;
 - fully static architecture (pre-computed JSON files, no API or database in production).
 
-> 🚧 In development — ETL written and tested, web interface in progress.
+> 🚀 First version live — component tests and cross-browser checks still to do.
 
-➡️ [View project](https://github.com/entrezunfredici/Vot-apol)
+➡️ [View project](https://github.com/entrezunfredici/Vot-apol) · 🌐 [Live site](https://voteapol.vocklor.com/)
 
 ### Weiagen
 
@@ -97,7 +100,7 @@ Work done notably on:
 - HTTP transport and an in-process mode for testing;
 - example service (CRM) and test suite.
 
-> 🚧 Prototype (v0.0) — specification written, first building blocks in place. Complements Weiagen's deny-by-default rights approach on the microservice side.
+> 🚧 Prototype (v0.0) — specification written, first building blocks and CI in place. Complements Weiagen's deny-by-default rights approach on the microservice side.
 
 ➡️ [View project](https://github.com/entrezunfredici/mircapgen)
 
@@ -107,7 +110,12 @@ Work done notably on:
 
 **Stack:** Python, pytest, GitHub Actions (tests across several Python versions).
 
-> 🚧 Very early stage.
+Work done notably on:
+- simulated sensors and predefined-sequence sensors;
+- monitor and target tracking;
+- unit and integration tests written test-first (TDD).
+
+> 🚧 Under active development.
 
 ➡️ [View project](https://github.com/entrezunfredici/RIVET)
 
@@ -125,6 +133,10 @@ Examples:
 
 ### Other projects & learning
 
+- 🚀 [SPAGE](https://github.com/entrezunfredici/SPAGE) — multiphysics simulation and 3D game engine in Rust, with a custom physics engine and renderer; first *headless* version (design in progress).
+- 🔌 [OMOCP](https://github.com/entrezunfredici/OMOCP) — OpenClaw plugin connecting an AI agent to Odoo through bounded, validated and auditable business actions (in progress).
+- 📥 [otp](https://github.com/entrezunfredici/otp) — *odoo_task_porter*: Python CLI to import/export Odoo 19 tasks (XML-RPC) from/to Markdown files.
+- 🧱 [pta](https://github.com/entrezunfredici/pta) — [Copier](https://copier.readthedocs.io) project template (Django or Express + Vue, Docker, Traefik, CI and Swarm deployment).
 - 🎛️ [k8s_neon_beat](https://github.com/entrezunfredici/k8s_neon_beat) — Kubernetes manifests to deploy *Neon Beat* (Rust backend, 3 React/Vite frontends, CouchDB) to production and staging.
 - ✈️ [Simairtra](https://github.com/entrezunfredici/Simairtra) — simplified air traffic simulator in C++ (design in progress).
 - 🤖 [ai_sandbox](https://github.com/entrezunfredici/ai_sandbox) — sandbox to explore AI step by step, starting with linear regression.
@@ -140,7 +152,7 @@ I'm mainly continuing to deepen:
 - Docker and Kubernetes;
 - distributed architectures;
 - testing and test-driven development (TDD);
-- C++ and machine learning basics;
+- Rust, C++ and machine learning basics;
 - COBOL, JCL, DB2, and the Mainframe environment.
 
 I'm also building several personal projects to experiment with new architectures and technologies.
